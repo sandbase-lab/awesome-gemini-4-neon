@@ -2,17 +2,17 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-40 Gemini 4 Neon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Neon on SandBase Lab. New to prompting Gemini 4 Neon? Start with the [prompt guide](prompt-guide.md).
+46 Gemini 4 Neon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Neon on SandBase Lab. New to prompting Gemini 4 Neon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (9)
 - [Motion graphics](#motion-graphics) (6)
-- [Games](#game) (3)
-- [Product UI](#ui-demo) (3)
+- [Games](#game) (4)
+- [Product UI](#ui-demo) (4)
 - [Explainers](#explainer) (3)
-- [Launch films](#launch-film) (3)
-- [Tests & comparisons](#comparison) (13)
+- [Launch films](#launch-film) (4)
+- [Tests & comparisons](#comparison) (16)
 
 <a id="3d-scene"></a>
 
@@ -375,6 +375,26 @@ all of it from one prompt, not a single line of code, while the Rockstar patch i
 prompt in the comments ↓
 ```
 
+### Procedural game spell effects in Three.js
+
+[@Vexo200](https://x.com/Vexo200/status/2126747785533780311) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126747785533780311/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126747785533780311?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+20 game spells in three.js, all pure code from Gemini 4 Neon.. and the method is now a free skill with 3,176 stars on github
+
+the characters came from tripo. every spell around them is procedural meshes and glsl shaders, with particles only as accents
+
+here's the workflow:
+
+- step 1: tripo + customuse: caster and enemy models, rigs and animations from mixamo
+- step 2: the prompt from the skill's readme, works in claude code, codex or antigravity: "use threejs-aaa-vfx-builder to upgrade this game's spells, weapons, and impact effects with distinct 3d silhouettes, anticipation -> impact -> aftermath choreography, depth-softened particles, selective hdr bloom, and motion verification"
+- step 3: every spell runs in 5 beats: buildup, telegraph, a 50-110 ms hold, the hit, cooling embers
+- step 4: no two spells share a shape. black hole, fire wall, chain cage, ice spikes, giant hands
+- step 5: budget: 45 extra draw calls on desktop, 20 on mobile, bloom only on the hottest cores
+
+would you ship these in your game as is, or still pay a vfx artist?
+```
+
 <a id="ui-demo"></a>
 
 ## Product UI
@@ -436,6 +456,27 @@ how to set up yours:
 your machine, your subscriptions
 
 save now, then read the full prompt + setup in the article below
+```
+
+### Autonomous agent swarm building a working application
+
+[@defileo](https://x.com/defileo/status/2126781640240480562) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126781640240480562/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126781640240480562?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+This should be f*cking illegal...
+
+one /swarm prompt to gemini 4 neon, then i walked away for 18 minutes
+
+while i was gone:
+
+→ neon planned the whole build
+→ hydrogen workers wrote the frontend, backend and tests in parallel
+→ a verifier tried to break every change
+→ idle agents slept at 0 tokens
+
+came back to a working app and a full report
+
+full setup + exact prompt in the image ↓
 ```
 
 <a id="explainer"></a>
@@ -560,6 +601,30 @@ Threw it at my open-source project, jev-browser-skill. The motion, the pacing, t
 
 The prompt:
 "Make a dynamic 20-second motion graphics launch video for my open-source project jev-browser-skill ('Give a site. Write a goal. Jev clicks.'), like it's the hero video on its GitHub README. Go all out."
+```
+
+### A launch film rendered from code at sixty fps
+
+[@shmidtqq](https://x.com/shmidtqq/status/2126744146434269381) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126744146434269381/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126744146434269381?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+this f*cking gemini 4 neon prompt is actually insane
+
+one message in the gemini app. 2 minutes later: 1,847 lines of code, a 60 fps launch film, the kind founders pay $500 for
+
+no editor. no stock. the film is the code: seek(t) draws every frame
+
+[the exact prompt is in the first reply]
+
+1/ open gemini, pick deeper analysis · 4 neon
+2/ paste the prompt, swap in your product, your look, one real number
+3/ save the answer as film.html, render it at 60 fps
+
+it needed 1 fix. one missing line. that was it
+
+the plan is $19.99. one client is $500. that's 25 months of pro for one video
+
+give this to your agent ↓
 ```
 
 <a id="comparison"></a>
@@ -786,4 +851,47 @@ gemini made a bowling pin in a hat and painted the goggles on like a yellow mark
 which one would you put in your game?
 
 prompt and workflow placed below
+```
+
+### A cinematic film comparison for a camera lens
+
+[@karankendre](https://x.com/karankendre/status/2126591745131786427) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2126591745131786427/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126591745131786427?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+I gave Gemini 4 Neon, Carbon and Hydrogen one prompt: make a cinematic film for a camera lens
+```
+
+### Pocket watch 3D model comparison in Blender
+
+[@0xRhinoX](https://x.com/0xRhinoX/status/2126764014004793356) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126764014004793356/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126764014004793356?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+Opus 5.6 made a gold pocket watch from 1900. Gemini 4 Neon made a f*cking kitchen clock.
+
+Round 2 in Blender. Same reference, same prompt.
+
+Opus kept the Roman numerals, the blued steel hands, the tiny seconds dial and the engraved lines on the lid.
+Neon turned it into 12, 3, 6, 9 and two grey sticks.
+
+Opus 5.6 still isn't even out.
+
+Full workflow and prompt in the article below
+```
+
+### A comparison of 3D helmet models
+
+[@0xOrionVega](https://x.com/0xOrionVega/status/2126772668603277458) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126772668603277458/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126772668603277458?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking DESTROYED it again
+
+same greek corinthian helmet from 500 BC. same blender. both got the reference
+
+opus hammered the bronze, put green verdigris in the dents, cut the eye holes and the nose guard, and built the horsehair crest strand by strand
+
+gemini made a yellow blob with a flat orange fin and painted two eyebrows on it
+
+which one are you sending into battle?
+
+prompt in the replies
 ```

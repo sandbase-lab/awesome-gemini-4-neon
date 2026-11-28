@@ -395,7 +395,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123184113561817370/video.mp4",
   "promptShared": false,
-  "featured": 1,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123184113561817370/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2123184113561817370"
  },
@@ -801,24 +801,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123384156629651678/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2123384156629651678"
- },
- {
-  "id": "2123386204314124437",
-  "title": "PlayStation 4 DualShock 4 WebGL 3D showcase",
-  "title_zh": "PS4 DualShock 4 手柄 WebGL 3D 展示",
-  "category": "3d-scene",
-  "author": {
-   "handle": "srikanthvaluri",
-   "name": "Sree"
-  },
-  "postUrl": "https://x.com/srikanthvaluri/status/2123386204314124437",
-  "createdAt": "2026-11-19T12:01:36.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123386204314124437/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123386204314124437/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2123386204314124437"
  },
  {
   "id": "2123410640849281398",
@@ -1250,7 +1232,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2124192968345338206/video.mp4",
   "promptShared": false,
-  "featured": 4,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2124192968345338206/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2124192968345338206"
  },
@@ -1522,7 +1504,7 @@
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2124892615946678458/video.mp4",
   "promptShared": true,
   "promptText": "Gemini 4 Neon is crazy good.\n\nI set it to Xhigh and asked for a video about Jensen huang’s comeback. That was the whole prompt.\n\n30 mins later, I had this clip. It used just 3% of my 5 hr limit.",
-  "featured": 3,
+  "featured": 4,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2124892615946678458/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2124892615946678458"
  },
@@ -1690,24 +1672,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125157673448677586/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125157673448677586"
- },
- {
-  "id": "2125174505501032537",
-  "title": "Interactive pixel art experience of a Japanese engawa",
-  "title_zh": "交互式日式缘侧像素艺术体验",
-  "category": "game",
-  "author": {
-   "handle": "sonuv_dev",
-   "name": "sou | Ai & Tech"
-  },
-  "postUrl": "https://x.com/sonuv_dev/status/2125174505501032537",
-  "createdAt": "2026-11-24T10:27:40.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125174505501032537/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125174505501032537/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125174505501032537"
  },
  {
   "id": "2125174944057507944",
@@ -2364,24 +2328,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125605916120691018"
  },
  {
-  "id": "2125607712864264256",
-  "title": "Rebuilding Stripe Press website with Gemini",
-  "title_zh": "使用 Gemini 重建 Stripe Press 网站",
-  "category": "ui-demo",
-  "author": {
-   "handle": "thebuggeddev",
-   "name": "The Bugged Dev"
-  },
-  "postUrl": "https://x.com/thebuggeddev/status/2125607712864264256",
-  "createdAt": "2026-11-25T15:09:05.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125607712864264256/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125607712864264256/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125607712864264256"
- },
- {
   "id": "2125618675994841564",
   "title": "A side-by-side comparison of two AI models",
   "title_zh": "两款AI模型的并排视频对比",
@@ -2975,7 +2921,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125895935184240784/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125895935184240784/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125895935184240784"
  },
@@ -3412,9 +3358,27 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126184852148138338/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 1,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126184852148138338/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126184852148138338"
+ },
+ {
+  "id": "2126186809902440836",
+  "title": "Progression clip for a Dragon Ball fan game",
+  "title_zh": "七龙珠同人游戏开发进度展示",
+  "category": "game",
+  "author": {
+   "handle": "aniketjart",
+   "name": "Aniket J"
+  },
+  "postUrl": "https://x.com/aniketjart/status/2126186809902440836",
+  "createdAt": "2026-11-27T05:30:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126186809902440836/video.mp4",
+  "promptShared": false,
+  "featured": 6,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126186809902440836/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126186809902440836"
  },
  {
   "id": "2126204647845335270",
@@ -3890,5 +3854,569 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126415514259816830/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126415514259816830"
+ },
+ {
+  "id": "2126428306589589650",
+  "title": "A scene built from pure ASCII characters",
+  "title_zh": "纯 ASCII 字符构建的动态场景",
+  "category": "particles",
+  "author": {
+   "handle": "0x0SojalSec",
+   "name": "Md Ismail Šojal 🕷️"
+  },
+  "postUrl": "https://x.com/0x0SojalSec/status/2126428306589589650",
+  "createdAt": "2026-11-27T21:29:50.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126428306589589650/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126428306589589650/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126428306589589650"
+ },
+ {
+  "id": "2126430237974040703",
+  "title": "Automated motion design for Black Friday ads",
+  "title_zh": "黑五广告的自动动态设计",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "Argona0x",
+   "name": "Argona"
+  },
+  "postUrl": "https://x.com/Argona0x/status/2126430237974040703",
+  "createdAt": "2026-11-27T21:37:30.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126430237974040703/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126430237974040703/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126430237974040703"
+ },
+ {
+  "id": "2126445939002884104",
+  "title": "An AI trading strategy agent swarm setup",
+  "title_zh": "基于 Gemini 4 Neon 的 AI 交易策略智能体",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "carm1nee",
+   "name": "Сarm1ne"
+  },
+  "postUrl": "https://x.com/carm1nee/status/2126445939002884104",
+  "createdAt": "2026-11-27T22:39:53.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126445939002884104/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126445939002884104/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126445939002884104"
+ },
+ {
+  "id": "2126481245731438965",
+  "title": "Lyric music video for Fading in the morning light",
+  "title_zh": "歌曲Fading in the morning light歌词音乐视频",
+  "category": "kinetic-type",
+  "author": {
+   "handle": "tshikimi",
+   "name": "竹花 樒"
+  },
+  "postUrl": "https://x.com/tshikimi/status/2126481245731438965",
+  "createdAt": "2026-11-28T01:00:11.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126481245731438965/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126481245731438965/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126481245731438965"
+ },
+ {
+  "id": "2126501833455907223",
+  "title": "An animated cartoon generated from a single prompt",
+  "title_zh": "单提示词生成的经典手绘风格卡通动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "Ali_F_Dev",
+   "name": "Ali F"
+  },
+  "postUrl": "https://x.com/Ali_F_Dev/status/2126501833455907223",
+  "createdAt": "2026-11-28T02:22:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126501833455907223/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126501833455907223/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126501833455907223"
+ },
+ {
+  "id": "2126560362988527728",
+  "title": "A game generated from video input",
+  "title_zh": "基于视频输入生成的游戏",
+  "category": "game",
+  "author": {
+   "handle": "thebuggeddev",
+   "name": "The Bugged Dev"
+  },
+  "postUrl": "https://x.com/thebuggeddev/status/2126560362988527728",
+  "createdAt": "2026-11-28T06:14:34.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126560362988527728/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126560362988527728/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126560362988527728"
+ },
+ {
+  "id": "2126591745131786427",
+  "title": "A cinematic film comparison for a camera lens",
+  "title_zh": "不同模型制作相机镜头电影短片的对比",
+  "category": "comparison",
+  "author": {
+   "handle": "karankendre",
+   "name": "Karan"
+  },
+  "postUrl": "https://x.com/karankendre/status/2126591745131786427",
+  "createdAt": "2026-11-28T08:19:16.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2126591745131786427/video.mp4",
+  "promptShared": true,
+  "promptText": "I gave Gemini 4 Neon, Carbon and Hydrogen one prompt: make a cinematic film for a camera lens",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2126591745131786427/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126591745131786427"
+ },
+ {
+  "id": "2126614550221062304",
+  "title": "A playable world of Monets Water Lilies",
+  "title_zh": "莫奈睡莲池塘的可玩 3D 虚拟世界",
+  "category": "game",
+  "author": {
+   "handle": "tigerjpeg",
+   "name": "Tiger"
+  },
+  "postUrl": "https://x.com/tigerjpeg/status/2126614550221062304",
+  "createdAt": "2026-11-28T09:49:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126614550221062304/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126614550221062304/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126614550221062304"
+ },
+ {
+  "id": "2126625397966352487",
+  "title": "Replicating a video scene using four technical approaches",
+  "title_zh": "使用四种技术方案完整复刻同一段视频场景",
+  "category": "comparison",
+  "author": {
+   "handle": "leaf_sanren",
+   "name": "Leaf Yeah!"
+  },
+  "postUrl": "https://x.com/leaf_sanren/status/2126625397966352487",
+  "createdAt": "2026-11-28T10:33:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126625397966352487/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126625397966352487/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126625397966352487"
+ },
+ {
+  "id": "2126656628292505653",
+  "title": "Interactive ASCII portrait in 2D Canvas",
+  "title_zh": "基于2D Canvas的交互式ASCII肖像",
+  "category": "particles",
+  "author": {
+   "handle": "sonuv_dev",
+   "name": "sou | Ai & Tech"
+  },
+  "postUrl": "https://x.com/sonuv_dev/status/2126656628292505653",
+  "createdAt": "2026-11-28T12:37:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126656628292505653/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126656628292505653/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126656628292505653"
+ },
+ {
+  "id": "2126683019323031722",
+  "title": "Animated tutorial video created with Motion Canvas",
+  "title_zh": "使用Motion Canvas制作的代码动画教程",
+  "category": "explainer",
+  "author": {
+   "handle": "7998l201",
+   "name": "Ryan"
+  },
+  "postUrl": "https://x.com/7998l201/status/2126683019323031722",
+  "createdAt": "2026-11-28T14:21:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126683019323031722/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126683019323031722/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126683019323031722"
+ },
+ {
+  "id": "2126688025820234234",
+  "title": "Animated music video with lyric motion",
+  "title_zh": "带有歌词动效的AI音乐视频",
+  "category": "kinetic-type",
+  "author": {
+   "handle": "TokyoChillscape",
+   "name": "Tokyo Chillscape - City Pop & Dance Beats"
+  },
+  "postUrl": "https://x.com/TokyoChillscape/status/2126688025820234234",
+  "createdAt": "2026-11-28T14:41:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126688025820234234/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126688025820234234/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126688025820234234"
+ },
+ {
+  "id": "2126696808122364004",
+  "title": "An automated motion design video with moving type",
+  "title_zh": "带有动态排版的自动动态设计视频",
+  "category": "kinetic-type",
+  "author": {
+   "handle": "Argona0x",
+   "name": "Argona"
+  },
+  "postUrl": "https://x.com/Argona0x/status/2126696808122364004",
+  "createdAt": "2026-11-28T15:16:45.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126696808122364004/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126696808122364004/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126696808122364004"
+ },
+ {
+  "id": "2126706103861879062",
+  "title": "World AIDS Day health awareness motion graphic",
+  "title_zh": "世界艾滋病日健康宣传动画短片",
+  "category": "explainer",
+  "author": {
+   "handle": "Ae_Pr_Trainer",
+   "name": "د. أشرف الدخاخني. مصمم فيديوهات وموشن جرافيكس 🇸🇦"
+  },
+  "postUrl": "https://x.com/Ae_Pr_Trainer/status/2126706103861879062",
+  "createdAt": "2026-11-28T15:53:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126706103861879062/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126706103861879062/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126706103861879062"
+ },
+ {
+  "id": "2126713089714442506",
+  "title": "Comparison of a 3D mechanical wasp in Three.js",
+  "title_zh": "Three.js中3D机械黄蜂生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "srikanthvaluri",
+   "name": "Sree"
+  },
+  "postUrl": "https://x.com/srikanthvaluri/status/2126713089714442506",
+  "createdAt": "2026-11-28T16:21:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126713089714442506/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126713089714442506/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126713089714442506"
+ },
+ {
+  "id": "2126721747143802971",
+  "title": "Five AI trading agents with glowing ring visualizer",
+  "title_zh": "带有发光圆环可视化器的五个AI交易代理",
+  "category": "ui-demo",
+  "author": {
+   "handle": "alpha404ai",
+   "name": "alpha404"
+  },
+  "postUrl": "https://x.com/alpha404ai/status/2126721747143802971",
+  "createdAt": "2026-11-28T16:55:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126721747143802971/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126721747143802971/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126721747143802971"
+ },
+ {
+  "id": "2126723176587739281",
+  "title": "A comparison of AI finance news video generation solutions",
+  "title_zh": "同一段比特币新闻的五种AI技术方案评测",
+  "category": "comparison",
+  "author": {
+   "handle": "SUOHA_AI",
+   "name": "梭哈.AI"
+  },
+  "postUrl": "https://x.com/SUOHA_AI/status/2126723176587739281",
+  "createdAt": "2026-11-28T17:01:32.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126723176587739281/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126723176587739281/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126723176587739281"
+ },
+ {
+  "id": "2126724736621203913",
+  "title": "Debugging code using Gemini 4 Neon tools",
+  "title_zh": "使用Gemini 4 Neon工具调试代码",
+  "category": "ui-demo",
+  "author": {
+   "handle": "0xKiyoro",
+   "name": "Kiyoro"
+  },
+  "postUrl": "https://x.com/0xKiyoro/status/2126724736621203913",
+  "createdAt": "2026-11-28T17:07:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126724736621203913/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126724736621203913/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126724736621203913"
+ },
+ {
+  "id": "2126726176810971635",
+  "title": "A 3D cinematic trailer session in Antigravity",
+  "title_zh": "使用 Gemini 4 Neon 制作的 3D 电影预告片",
+  "category": "3d-scene",
+  "author": {
+   "handle": "AmirMushich",
+   "name": "AmirMušić"
+  },
+  "postUrl": "https://x.com/AmirMushich/status/2126726176810971635",
+  "createdAt": "2026-11-28T17:13:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126726176810971635/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126726176810971635/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126726176810971635"
+ },
+ {
+  "id": "2126728049085518173",
+  "title": "Biomechanical video analysis of a running stride",
+  "title_zh": "跑步姿态与身体受力点的视频分析",
+  "category": "explainer",
+  "author": {
+   "handle": "drivascos",
+   "name": "diego rivas"
+  },
+  "postUrl": "https://x.com/drivascos/status/2126728049085518173",
+  "createdAt": "2026-11-28T17:20:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126728049085518173/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126728049085518173/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126728049085518173"
+ },
+ {
+  "id": "2126733678772638152",
+  "title": "AI trading hedge fund desk with Gemini 4 Neon",
+  "title_zh": "基于Gemini 4 Neon的AI交易对冲基金工作台",
+  "category": "ui-demo",
+  "author": {
+   "handle": "carm1nee",
+   "name": "Сarm1ne"
+  },
+  "postUrl": "https://x.com/carm1nee/status/2126733678772638152",
+  "createdAt": "2026-11-28T17:43:16.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126733678772638152/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126733678772638152/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126733678772638152"
+ },
+ {
+  "id": "2126737836208693490",
+  "title": "Designing an ambitious city in Cities Skylines",
+  "title_zh": "在都市天际线中设计雄心勃勃的城市",
+  "category": "comparison",
+  "author": {
+   "handle": "radshaan",
+   "name": "Ishan"
+  },
+  "postUrl": "https://x.com/radshaan/status/2126737836208693490",
+  "createdAt": "2026-11-28T17:59:47.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126737836208693490/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126737836208693490/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126737836208693490"
+ },
+ {
+  "id": "2126744146434269381",
+  "title": "A launch film rendered from code at sixty fps",
+  "title_zh": "用代码渲染的六十帧发布片",
+  "category": "launch-film",
+  "author": {
+   "handle": "shmidtqq",
+   "name": "shmidt"
+  },
+  "postUrl": "https://x.com/shmidtqq/status/2126744146434269381",
+  "createdAt": "2026-11-28T18:24:52.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126744146434269381/video.mp4",
+  "promptShared": true,
+  "promptText": "this f*cking gemini 4 neon prompt is actually insane\n\none message in the gemini app. 2 minutes later: 1,847 lines of code, a 60 fps launch film, the kind founders pay $500 for\n\nno editor. no stock. the film is the code: seek(t) draws every frame\n\n[the exact prompt is in the first reply]\n\n1/ open gemini, pick deeper analysis · 4 neon\n2/ paste the prompt, swap in your product, your look, one real number\n3/ save the answer as film.html, render it at 60 fps\n\nit needed 1 fix. one missing line. that was it\n\nthe plan is $19.99. one client is $500. that's 25 months of pro for one video\n\ngive this to your agent ↓",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126744146434269381/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126744146434269381"
+ },
+ {
+  "id": "2126747785533780311",
+  "title": "Procedural game spell effects in Three.js",
+  "title_zh": "Three.js中程序化生成的游戏技能法术特效",
+  "category": "game",
+  "author": {
+   "handle": "Vexo200",
+   "name": "Vexo"
+  },
+  "postUrl": "https://x.com/Vexo200/status/2126747785533780311",
+  "createdAt": "2026-11-28T18:39:19.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126747785533780311/video.mp4",
+  "promptShared": true,
+  "promptText": "20 game spells in three.js, all pure code from Gemini 4 Neon.. and the method is now a free skill with 3,176 stars on github\n\nthe characters came from tripo. every spell around them is procedural meshes and glsl shaders, with particles only as accents\n\nhere's the workflow:\n\n- step 1: tripo + customuse: caster and enemy models, rigs and animations from mixamo\n- step 2: the prompt from the skill's readme, works in claude code, codex or antigravity: \"use threejs-aaa-vfx-builder to upgrade this game's spells, weapons, and impact effects with distinct 3d silhouettes, anticipation -> impact -> aftermath choreography, depth-softened particles, selective hdr bloom, and motion verification\"\n- step 3: every spell runs in 5 beats: buildup, telegraph, a 50-110 ms hold, the hit, cooling embers\n- step 4: no two spells share a shape. black hole, fire wall, chain cage, ice spikes, giant hands\n- step 5: budget: 45 extra draw calls on desktop, 20 on mobile, bloom only on the hottest cores\n\nwould you ship these in your game as is, or still pay a vfx artist?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126747785533780311/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126747785533780311"
+ },
+ {
+  "id": "2126753491762970628",
+  "title": "A 3D kart racing game on a floating circuit",
+  "title_zh": "运行于浏览器中的3D卡丁车彩虹赛道游戏",
+  "category": "game",
+  "author": {
+   "handle": "wikiwayne",
+   "name": "Wayne Lowry"
+  },
+  "postUrl": "https://x.com/wikiwayne/status/2126753491762970628",
+  "createdAt": "2026-11-28T19:02:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126753491762970628/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126753491762970628/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126753491762970628"
+ },
+ {
+  "id": "2126754764008362395",
+  "title": "Reconstructed automated Bitcoin trading terminal",
+  "title_zh": "基于钱包交易策略重建的比特币交易终端",
+  "category": "ui-demo",
+  "author": {
+   "handle": "0xGull",
+   "name": "Gull"
+  },
+  "postUrl": "https://x.com/0xGull/status/2126754764008362395",
+  "createdAt": "2026-11-28T19:07:03.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126754764008362395/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126754764008362395/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126754764008362395"
+ },
+ {
+  "id": "2126756904974135749",
+  "title": "Automated Bitcoin trading bot multi-agent workflow",
+  "title_zh": "多智能体比特币自动交易程序演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "0xJamino",
+   "name": "Jamino"
+  },
+  "postUrl": "https://x.com/0xJamino/status/2126756904974135749",
+  "createdAt": "2026-11-28T19:15:34.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126756904974135749/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126756904974135749/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126756904974135749"
+ },
+ {
+  "id": "2126764014004793356",
+  "title": "Pocket watch 3D model comparison in Blender",
+  "title_zh": "Blender中的复古怀表3D建模对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0xRhinoX",
+   "name": "Rhino"
+  },
+  "postUrl": "https://x.com/0xRhinoX/status/2126764014004793356",
+  "createdAt": "2026-11-28T19:43:48.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126764014004793356/video.mp4",
+  "promptShared": true,
+  "promptText": "Opus 5.6 made a gold pocket watch from 1900. Gemini 4 Neon made a f*cking kitchen clock.\n\nRound 2 in Blender. Same reference, same prompt.\n\nOpus kept the Roman numerals, the blued steel hands, the tiny seconds dial and the engraved lines on the lid.\nNeon turned it into 12, 3, 6, 9 and two grey sticks.\n\nOpus 5.6 still isn't even out.\n\nFull workflow and prompt in the article below",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126764014004793356/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126764014004793356"
+ },
+ {
+  "id": "2126772668603277458",
+  "title": "A comparison of 3D helmet models",
+  "title_zh": "3D头盔模型的效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0xOrionVega",
+   "name": "Orion"
+  },
+  "postUrl": "https://x.com/0xOrionVega/status/2126772668603277458",
+  "createdAt": "2026-11-28T20:18:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126772668603277458/video.mp4",
+  "promptShared": true,
+  "promptText": "gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking DESTROYED it again\n\nsame greek corinthian helmet from 500 BC. same blender. both got the reference\n\nopus hammered the bronze, put green verdigris in the dents, cut the eye holes and the nose guard, and built the horsehair crest strand by strand\n\ngemini made a yellow blob with a flat orange fin and painted two eyebrows on it\n\nwhich one are you sending into battle?\n\nprompt in the replies",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126772668603277458/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126772668603277458"
+ },
+ {
+  "id": "2126781640240480562",
+  "title": "Autonomous agent swarm building a working application",
+  "title_zh": "使用智能体集群自动构建完整应用程序",
+  "category": "ui-demo",
+  "author": {
+   "handle": "defileo",
+   "name": "Defileo🔮"
+  },
+  "postUrl": "https://x.com/defileo/status/2126781640240480562",
+  "createdAt": "2026-11-28T20:53:51.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126781640240480562/video.mp4",
+  "promptShared": true,
+  "promptText": "This should be f*cking illegal...\n\none /swarm prompt to gemini 4 neon, then i walked away for 18 minutes\n\nwhile i was gone:\n\n→ neon planned the whole build\n→ hydrogen workers wrote the frontend, backend and tests in parallel\n→ a verifier tried to break every change\n→ idle agents slept at 0 tokens\n\ncame back to a working app and a full report\n\nfull setup + exact prompt in the image ↓",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126781640240480562/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126781640240480562"
+ },
+ {
+  "id": "2126782367163654571",
+  "title": "A launch film pipeline using Gemini 4 Neon",
+  "title_zh": "使用Gemini 4 Neon的发布会影片工作流",
+  "category": "launch-film",
+  "author": {
+   "handle": "shmidtqq",
+   "name": "shmidt"
+  },
+  "postUrl": "https://x.com/shmidtqq/status/2126782367163654571",
+  "createdAt": "2026-11-28T20:56:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126782367163654571/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126782367163654571/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126782367163654571"
  }
 ]
