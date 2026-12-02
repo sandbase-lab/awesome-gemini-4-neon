@@ -2,17 +2,17 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-55 Gemini 4 Neon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Neon on SandBase Lab. New to prompting Gemini 4 Neon? Start with the [prompt guide](prompt-guide.md).
+58 Gemini 4 Neon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Neon on SandBase Lab. New to prompting Gemini 4 Neon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
 - [3D scenes](#3d-scene) (9)
-- [Motion graphics](#motion-graphics) (6)
+- [Motion graphics](#motion-graphics) (7)
 - [Games](#game) (4)
 - [Product UI](#ui-demo) (7)
 - [Explainers](#explainer) (4)
 - [Launch films](#launch-film) (4)
-- [Tests & comparisons](#comparison) (21)
+- [Tests & comparisons](#comparison) (23)
 
 <a id="3d-scene"></a>
 
@@ -323,6 +323,28 @@ No AI video generation.
 No human edits.
 Just code.
 Has Gemini finally caught up with Claude, or has it already surpassed it? 👀
+```
+
+### Layered paper-cut stop motion short film
+
+[@leaf_sanren](https://x.com/leaf_sanren/status/2128081750999847153) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128081750999847153/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128081750999847153?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+😮卧槽！！！所以 Antigravity + Gemini 4 Neon还是恐怖如斯么？！！！🤔
+
+Neon花了我258 点 Google Flow 积分，试着复刻二创了 @HaileyAILabs 爆火的剪纸短片👇 复刻生成的的提示词也附上👇，我觉得做的一般，不知道你们觉得咋样？
+
+下面是当时antigravity自动喂给 Google Flow（omni_1_2_flash r2v 模式）的第 1 段原版提示词，风格参考了作者开源的仓库 http://github.com/lhlGitHub/create-paper-world-videos，想试的朋友拿去换个角色就能直接跑：
+
+A 15-second stop-motion-style 2D layered paper-cut and photorealistic live-action desktop short film, strictly maintaining the exact paper-cut girl (black bob with three wispy top strands, round yellow-apricot cheeks, freckles, vermilion red short coat with yellow buttons, pleated black skirt, yellow boots, flat matte cardboard paper-cut thickness), exact tangerine-orange layered paper-cut goldfish, dark walnut wooden desk, warm sunlit window bokeh, and real human hand with wooden blue colored pencil from the reference images. No text, no subtitles, no dialogue.
+
+00:00-00:04: Opening on the exact scene of image 1 at low eye-level macro angle. The real human hand from the right briskly scribbles with the blue colored pencil, causing thick layered matte cobalt-blue paper ocean waves to ripple and expand toward the girl trapped on her tiny torn cream paper sand island. She puts her hands on her hips, frowns indignantly, and stomps one yellow paper boot with a tiny grumpy huff.
+
+00:04-00:09: Cut to a closer eye-level angle. Determined, the paper-cut girl leans forward, grips the curled edge of the cobalt-blue paper ocean with both hands, and yanks the entire layered blue paper sea upward like peeling back a heavy paper blanket! The sudden lift knocks the tip of the real blue colored pencil back into the air; the real human hand recoils in startled surprise. Crisp paper-peeling and rustling sounds.
+
+00:09-00:15: As the girl holds up the curled cobalt-blue paper ocean canopy (matching image 2), the bare dark walnut wooden desk underneath is revealed with two shiny real silver paperclips and the bright tangerine-orange layered paper-cut goldfish flopping energetically on the wood! The girl gasps softly with wide amazed eyes. The orange paper goldfish flops and hops playfully out from under the paper edge onto the open wooden desk; the girl lets the blue paper sheet settle curled behind her and darts eagerly out off the torn paper onto the real wooden table chasing after the fish.
+
+Audio: Light whimsical European chamber music (playful pizzicato strings and soft piano), crisp blue pencil scratching, satisfying thick paper peeling and crinkling foley, tiny rapid paper footsteps, soft papery flopping sounds, and a tiny cute wordless gasp. Keep lighting, character silhouette, flat paper texture, and object count completely consistent.
 ```
 
 <a id="game"></a>
@@ -1008,6 +1030,49 @@ which one are you sending into battle?
 prompt in the replies
 ```
 
+### Four AI models coding Havoc in Heaven animations
+
+[@xsj0413](https://x.com/xsj0413/status/2126898164896850228) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126898164896850228/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126898164896850228?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+严重降智嫌疑！！！！！！！
+闲来无事做了个测试：
+
+用同一条提示词，让当前最火的四个模型
+ Gemini 4 Neon、GPT 6.2 Astra、Claude Opus 5.5、Claude Sonnet 5.5 
+只靠写代码各做一段 60 秒的《大闹天宫》动画（画面和配乐都要）。全部一次直出，不修改。4个视频和提示词放在了最后
+
+应该是灰度到了sonnet 5.6  因为结果太让人震惊了😱
+
+【4 个模型的消耗与工具】
+Gemini 4 Neon  Xhigh：
+用时：42 分 21 秒 
+消耗：总计 713.3 万 token 
+工具：在 Chrome 浏览器里写代码画画面；Python 合成配乐；FFmpeg 合成视频
+
+GPT 6.2 Astra xhigh 
+用时：14 分 57 秒 
+消耗：总计 601.5 万 token
+工具：Node.js 写代码画画面（不开浏览器）；配乐也用 Node.js 合成；FFmpeg 合成视频
+
+Claude Opus 5.5 high
+ 用时：43 分 52 秒 
+消耗：总计 1890.0 万 token
+工具：全程只用 Python，画面和配乐都是它写的；FFmpeg 合成视频
+
+Claude Sonnet 5.5 最高档
+ 用时：1 小时 19 分 35 秒 
+消耗：总计 3936.3 万 token
+工具：在 Chrome 浏览器里写代码画画面；Python 合成配乐；FFmpeg 合成视频
+
+完整提示词如下
+完全用代码制作一段60秒的《大闹天宫》动画视频。先了解大闹天宫的故事，再据此创作。要求人物精致，背景精致美丽，动作流畅，特效充足，感情细腻，音乐卡点准确。可用Python、Motion Canvas、Three.js、Blender等工具，禁止使用任何视频生成模型和图片生成模型。不得使用本机已有的任何视频制作技能和模板，全凭你自己的能力。同级目录里其他模型的作品不要看。做完写汇报：用了哪些工具、库、素材（含来源和许可）
+
+视频分别为Gemini 4 Neon、GPT 6.2 Astra、Claude Opus 5.5、Claude Sonnet 5.5制作
+
+各位大佬来评价一下吧
+```
+
 ### Comparison of 3D drone shots of Victoria Harbour
 
 [@leaf_sanren](https://x.com/leaf_sanren/status/2126944249136730359) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126944249136730359/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126944249136730359?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
@@ -1069,6 +1134,24 @@ Opus 5.6 isn't even out yet.
 Full workflow, prompt and Blender setup in the article below
 ```
 
+### Opus 5.6 versus Gemini 4 Neon 3D samurai kabuto
+
+[@0xOrionVega](https://x.com/0xOrionVega/status/2127136624328769595) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127136624328769595/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127136624328769595?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+gemini 4 neon was my favorite for 3D. opus 5.6 just f*cking HUMILIATED it
+
+same samurai kabuto with a face mask. same blender. both got the reference
+
+opus kept the gold horns, the clan crests on the side flaps, the red face mask with a real mustache and the blue lacing with red x stitches. 2.48 MILLION polygons
+
+gemini made a RICE COOKER. black lid, yellow knob, blue pot, 34k polygons. then it ticked "lacing" as done
+
+which one is going in your game?
+
+prompt in the replies
+```
+
 ### Hydraulic press crushing objects comparison
 
 [@BreezeOg1](https://x.com/BreezeOg1/status/2127641470416900532) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127641470416900532/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127641470416900532?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
@@ -1089,7 +1172,7 @@ At this point, I sort of miss the openai competition
 
 ### Opus 5.5 versus Gemini 4 Neon Billie Jean minifig
 
-[@Snoopyxxxik0](https://x.com/Snoopyxxxik0/status/2127840221157032051) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127840221157032051/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127840221157032051?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+[@nuvi0x](https://x.com/nuvi0x/status/2127840221157032051) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127840221157032051/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127840221157032051?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
 
 ```text
 Opus 5.5 rebuilt Michael Jackson's Billie Jean minifig in Blender. Gemini 4 Neon made a f*cking waiter.
