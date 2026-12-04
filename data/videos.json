@@ -2764,24 +2764,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125792726692266222"
  },
  {
-  "id": "2125801723172467109",
-  "title": "Comparison of Moroccan palace in Three.js code",
-  "title_zh": "摩洛哥宫殿Three.js代码生成效果对比",
-  "category": "comparison",
-  "author": {
-   "handle": "teddyaisi",
-   "name": "Teddy"
-  },
-  "postUrl": "https://x.com/teddyaisi/status/2125801723172467109",
-  "createdAt": "2026-11-26T04:00:00.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125801723172467109/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125801723172467109/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125801723172467109"
- },
- {
   "id": "2125824275479449736",
   "title": "Noir horror game prototype with PS1 graphics",
   "title_zh": "带有PS1风格图形的黑色恐怖游戏原型",
@@ -3304,7 +3286,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126186809902440836/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126186809902440836/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126186809902440836"
  },
@@ -3978,7 +3960,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126648060679782793/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126648060679782793/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126648060679782793"
  },
@@ -4360,24 +4342,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126728049085518173/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126728049085518173"
- },
- {
-  "id": "2126733678772638152",
-  "title": "AI trading hedge fund desk with Gemini 4 Neon",
-  "title_zh": "基于Gemini 4 Neon的AI交易对冲基金工作台",
-  "category": "ui-demo",
-  "author": {
-   "handle": "carm1nee",
-   "name": "Сarm1ne"
-  },
-  "postUrl": "https://x.com/carm1nee/status/2126733678772638152",
-  "createdAt": "2026-11-28T17:43:16.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126733678772638152/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126733678772638152/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126733678772638152"
  },
  {
   "id": "2126737836208693490",
@@ -5201,6 +5165,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127555324974690492"
  },
  {
+  "id": "2127595681909186616",
+  "title": "Browser world inspired by Grand Theft Auto",
+  "title_zh": "受GTA启发的网页端开放世界",
+  "category": "game",
+  "author": {
+   "handle": "btn0s",
+   "name": "bt norris"
+  },
+  "postUrl": "https://x.com/btn0s/status/2127595681909186616",
+  "createdAt": "2026-12-01T02:48:34.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127595681909186616/video.mp4",
+  "promptShared": false,
+  "featured": 6,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127595681909186616/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127595681909186616"
+ },
+ {
   "id": "2127602189551947909",
   "title": "Rigged and animated 3D bird from images",
   "title_zh": "从图像生成的带骨骼绑定与动画的3D鸟",
@@ -5217,6 +5199,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127602189551947909/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127602189551947909"
+ },
+ {
+  "id": "2127619683277009333",
+  "title": "Code-based cinematic product launch video",
+  "title_zh": "纯代码渲染的产品发布宣传片",
+  "category": "launch-film",
+  "author": {
+   "handle": "jonson_coder",
+   "name": "Jonson"
+  },
+  "postUrl": "https://x.com/jonson_coder/status/2127619683277009333",
+  "createdAt": "2026-12-01T04:23:56.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127619683277009333/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127619683277009333/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127619683277009333"
  },
  {
   "id": "2127625434108207387",
@@ -5980,6 +5980,24 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128221280671355134"
  },
  {
+  "id": "2128227709885255909",
+  "title": "Zero gravity waterbed scene comparison between models",
+  "title_zh": "零重力水床场景模型生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "HyperFocusss",
+   "name": "Hyper Focus"
+  },
+  "postUrl": "https://x.com/HyperFocusss/status/2128227709885255909",
+  "createdAt": "2026-12-02T20:40:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128227709885255909/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128227709885255909/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128227709885255909"
+ },
+ {
   "id": "2128235346534052138",
   "title": "Pure code fox scene generated from one prompt",
   "title_zh": "单提示词纯代码生成的狐狸场景对比",
@@ -5996,5 +6014,513 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128235346534052138/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128235346534052138"
+ },
+ {
+  "id": "2128267644763787500",
+  "title": "A short animation created without external assets",
+  "title_zh": "无需外部素材生成的短动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "ExactlyJosh",
+   "name": "Joshua Gabriel"
+  },
+  "postUrl": "https://x.com/ExactlyJosh/status/2128267644763787500",
+  "createdAt": "2026-12-02T23:18:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128267644763787500/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128267644763787500/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128267644763787500"
+ },
+ {
+  "id": "2128278043546317158",
+  "title": "Automated quantitative trading lab setup guide",
+  "title_zh": "搭建自动化量化交易策略实验室",
+  "category": "explainer",
+  "author": {
+   "handle": "carm1nee",
+   "name": "Сarm1ne"
+  },
+  "postUrl": "https://x.com/carm1nee/status/2128278043546317158",
+  "createdAt": "2026-12-03T00:00:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128278043546317158/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128278043546317158/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128278043546317158"
+ },
+ {
+  "id": "2128279176188772795",
+  "title": "Sacred tree 3D scenes across four AI models",
+  "title_zh": "四款模型生成的神圣之树 3D 场景",
+  "category": "comparison",
+  "author": {
+   "handle": "0xLupenn",
+   "name": "Lupen"
+  },
+  "postUrl": "https://x.com/0xLupenn/status/2128279176188772795",
+  "createdAt": "2026-12-03T00:04:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128279176188772795/video.mp4",
+  "promptShared": true,
+  "promptText": "Pixar spends $175 million on a single movie and renders each frame for 24 hours. I gave four AI models the same prompt and all four built a full 3D scene from scratch\n\nFable 5.2 vs Opus 5.5 vs Gemini 4 Neon vs Sonnet 5.5. One prompt - \"Sacred Tree.\" Fable built a glowing structure of rings and spirals above water, Opus made a Japanese sakura in the rain with every drop reflecting, Gemini created a crystal tree with floating stone spheres, and Sonnet grew a living tree with golden roots in fog\n\nWater moves, leaves fall, light shifts in real time. Each model chose its own palette, its own physics, its own atmosphere - and none repeated the other. Everything runs in the browser with zero lines of code\n\nWatch this video. An animation studio of 200 people versus four prompts - and the prompts are already winning",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128279176188772795/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128279176188772795"
+ },
+ {
+  "id": "2128324447891259401",
+  "title": "Bodycam city scene in HTML and JavaScript",
+  "title_zh": "纯HTML与JavaScript构建的随身镜头城市场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "alexmichael",
+   "name": "Alex"
+  },
+  "postUrl": "https://x.com/alexmichael/status/2128324447891259401",
+  "createdAt": "2026-12-03T03:04:25.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128324447891259401/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128324447891259401/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128324447891259401"
+ },
+ {
+  "id": "2128341357534351816",
+  "title": "Azuchi Castle and castle town in Three.js",
+  "title_zh": "Three.js安土城与城下町3D场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "takamasa045",
+   "name": "伊藤貴將（いとぱん）｜AI創作ラボ 仲間募集中🤝"
+  },
+  "postUrl": "https://x.com/takamasa045/status/2128341357534351816",
+  "createdAt": "2026-12-03T04:11:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128341357534351816/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128341357534351816/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128341357534351816"
+ },
+ {
+  "id": "2128373303782060185",
+  "title": "Motion graphics breakdown of invariant subspace problem",
+  "title_zh": "不变子空间数学难题证明的动效解析",
+  "category": "explainer",
+  "author": {
+   "handle": "HarshithLucky3",
+   "name": "Harshith"
+  },
+  "postUrl": "https://x.com/HarshithLucky3/status/2128373303782060185",
+  "createdAt": "2026-12-03T06:18:33.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128373303782060185/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128373303782060185/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128373303782060185"
+ },
+ {
+  "id": "2128429149349921117",
+  "title": "Motion graphics for two fictional brands",
+  "title_zh": "为两个虚构品牌设计的动态图形视频",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "happy_place247",
+   "name": "happy place| AI Creator"
+  },
+  "postUrl": "https://x.com/happy_place247/status/2128429149349921117",
+  "createdAt": "2026-12-03T10:00:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128429149349921117/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128429149349921117/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128429149349921117"
+ },
+ {
+  "id": "2128448976362053775",
+  "title": "Robot arm motion and wear simulation",
+  "title_zh": "机械臂3D运动与磨损模拟",
+  "category": "3d-scene",
+  "author": {
+   "handle": "0xWast3",
+   "name": "wast3"
+  },
+  "postUrl": "https://x.com/0xWast3/status/2128448976362053775",
+  "createdAt": "2026-12-03T11:19:15.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128448976362053775/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128448976362053775/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128448976362053775"
+ },
+ {
+  "id": "2128461103122325979",
+  "title": "Game visual effects generated with pure code",
+  "title_zh": "纯代码生成的游戏视觉特效",
+  "category": "game",
+  "author": {
+   "handle": "hakimieiqbal",
+   "name": "Hakimi Eiqbal"
+  },
+  "postUrl": "https://x.com/hakimieiqbal/status/2128461103122325979",
+  "createdAt": "2026-12-03T12:07:26.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128461103122325979/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128461103122325979/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128461103122325979"
+ },
+ {
+  "id": "2128468616979132752",
+  "title": "Rocket launch 3D generation model comparison",
+  "title_zh": "火箭发射3D生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Bhavani_00007",
+   "name": "Bhavy☄️"
+  },
+  "postUrl": "https://x.com/Bhavani_00007/status/2128468616979132752",
+  "createdAt": "2026-12-03T12:37:17.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128468616979132752/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128468616979132752/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128468616979132752"
+ },
+ {
+  "id": "2128481883768193067",
+  "title": "A European house with inflatables and light counter",
+  "title_zh": "配有充气装置和灯光计数器的欧洲房屋",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "wikiwayne",
+   "name": "Wayne Lowry"
+  },
+  "postUrl": "https://x.com/wikiwayne/status/2128481883768193067",
+  "createdAt": "2026-12-03T13:30:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128481883768193067/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128481883768193067/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128481883768193067"
+ },
+ {
+  "id": "2128487697157435397",
+  "title": "Rooster run 3D model comparison",
+  "title_zh": "公鸡快跑3D模型效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Bhavani_00007",
+   "name": "Bhavy☄️"
+  },
+  "postUrl": "https://x.com/Bhavani_00007/status/2128487697157435397",
+  "createdAt": "2026-12-03T13:53:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128487697157435397/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/opus-5-5/2128487697157435397/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128487697157435397"
+ },
+ {
+  "id": "2128496526779728055",
+  "title": "A horror short film created in Three.js",
+  "title_zh": "使用 Three.js 制作的日式恐怖短片",
+  "category": "3d-scene",
+  "author": {
+   "handle": "teddyaisi",
+   "name": "Teddy"
+  },
+  "postUrl": "https://x.com/teddyaisi/status/2128496526779728055",
+  "createdAt": "2026-12-03T14:28:12.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128496526779728055/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128496526779728055/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128496526779728055"
+ },
+ {
+  "id": "2128498354829037755",
+  "title": "Benchmark comparison of frontier coding models",
+  "title_zh": "前沿代码模型的基准测试对比",
+  "category": "comparison",
+  "author": {
+   "handle": "fomoebka",
+   "name": "fomoebka"
+  },
+  "postUrl": "https://x.com/fomoebka/status/2128498354829037755",
+  "createdAt": "2026-12-03T14:35:28.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128498354829037755/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-sol/2128498354829037755/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128498354829037755"
+ },
+ {
+  "id": "2128501624524157120",
+  "title": "Real-time video relighting tool demonstration",
+  "title_zh": "实时视频重新打光工具演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "egebese",
+   "name": "Ege Beşe"
+  },
+  "postUrl": "https://x.com/egebese/status/2128501624524157120",
+  "createdAt": "2026-12-03T14:48:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128501624524157120/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128501624524157120/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128501624524157120"
+ },
+ {
+  "id": "2128518276821160237",
+  "title": "A 1970s Paris street scene in Three.js",
+  "title_zh": "Three.js 重现 1970 年代巴黎街景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "GeokenAI",
+   "name": "George Kenwright"
+  },
+  "postUrl": "https://x.com/GeokenAI/status/2128518276821160237",
+  "createdAt": "2026-12-03T15:54:37.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128518276821160237/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128518276821160237/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128518276821160237"
+ },
+ {
+  "id": "2128523785238413677",
+  "title": "Tokyo Shuto Expressway driving game in Three.js",
+  "title_zh": "Three.js 制作的东京首都高驾驶游戏",
+  "category": "game",
+  "author": {
+   "handle": "Rohit_115",
+   "name": "Rohit"
+  },
+  "postUrl": "https://x.com/Rohit_115/status/2128523785238413677",
+  "createdAt": "2026-12-03T16:16:31.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128523785238413677/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128523785238413677/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128523785238413677"
+ },
+ {
+  "id": "2128525194151211261",
+  "title": "Comparison of four models generating 3D amusement park",
+  "title_zh": "四款模型生成3D灯光游乐园对比",
+  "category": "comparison",
+  "author": {
+   "handle": "laopai1990",
+   "name": "Patrick 老派"
+  },
+  "postUrl": "https://x.com/laopai1990/status/2128525194151211261",
+  "createdAt": "2026-12-03T16:22:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128525194151211261/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gpt-6-2-astra/2128525194151211261/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128525194151211261"
+ },
+ {
+  "id": "2128528967665688620",
+  "title": "Comparison of Christmas snow globes built in HTML",
+  "title_zh": "两款模型制作HTML圣诞雪花球对比",
+  "category": "comparison",
+  "author": {
+   "handle": "hypeorhelp",
+   "name": "Flow State | Practical AI"
+  },
+  "postUrl": "https://x.com/hypeorhelp/status/2128528967665688620",
+  "createdAt": "2026-12-03T16:37:06.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128528967665688620/video.mp4",
+  "promptShared": true,
+  "promptText": "I gave Gemini and Claude the same prompt: build a Christmas snow globe in one HTML file. First answer, no edits.\nBoth passed all 5 checks. They still look nothing alike.\n\nGemini 4 Neon (moderate thinking): 3 houses, 6 pine trees, a snowman, a street lamp. 1,500 big flakes, and a shake whips them into a swirl.\n\nClaude Opus 5.5 (medium effort): 2 houses, 3 trees with stars on top, a snowman, a street lamp. 2,400 flakes, but they're small. On a phone you'll barely see them. A third of the snow starts already lying on the ground.\n\nBoth globes wobble when you shake them, and both work with the mouse and the space bar.\n\nThe checks: it runs, the village is inside the glass, the snow is visible and falls slowly, the shake works, the snow settles again.\n\nOn video Gemini wins, simply because you can see the snow. Claude did it in 655 lines of code, Gemini needed 993.\n\nWhich one would you put on your desktop for December?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128528967665688620/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128528967665688620"
+ },
+ {
+  "id": "2128529556478771672",
+  "title": "Smooth UI components generated from open-source libraries",
+  "title_zh": "基于开源库生成的流畅 UI 组件",
+  "category": "ui-demo",
+  "author": {
+   "handle": "kaijucode",
+   "name": "Kaiju"
+  },
+  "postUrl": "https://x.com/kaijucode/status/2128529556478771672",
+  "createdAt": "2026-12-03T16:39:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128529556478771672/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128529556478771672/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128529556478771672"
+ },
+ {
+  "id": "2128536993714094576",
+  "title": "Comparing game generation across three AI models",
+  "title_zh": "三款模型游戏生成效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "amirabs",
+   "name": "Amir Sadeghian"
+  },
+  "postUrl": "https://x.com/amirabs/status/2128536993714094576",
+  "createdAt": "2026-12-03T17:09:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128536993714094576/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128536993714094576/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128536993714094576"
+ },
+ {
+  "id": "2128546115096375500",
+  "title": "AI game dev log with companion robot TARS",
+  "title_zh": "带有同伴机器人TARS的AI游戏开发日志",
+  "category": "game",
+  "author": {
+   "handle": "camperaigg",
+   "name": "camper 🦎🎣"
+  },
+  "postUrl": "https://x.com/camperaigg/status/2128546115096375500",
+  "createdAt": "2026-12-03T17:45:14.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128546115096375500/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128546115096375500/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128546115096375500"
+ },
+ {
+  "id": "2128552717995958705",
+  "title": "Three.js demo created with Gemini 4 Neon",
+  "title_zh": "基于 Gemini 4 Neon 的 Three.js 演示",
+  "category": "3d-scene",
+  "author": {
+   "handle": "dom_scholz",
+   "name": "Dominik Scholz"
+  },
+  "postUrl": "https://x.com/dom_scholz/status/2128552717995958705",
+  "createdAt": "2026-12-03T18:11:29.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128552717995958705/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128552717995958705/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128552717995958705"
+ },
+ {
+  "id": "2128559635304939738",
+  "title": "Minecraft building benchmark comparison across thirty models",
+  "title_zh": "三十款模型Minecraft建造基准评测对比",
+  "category": "comparison",
+  "author": {
+   "handle": "RapidataAI",
+   "name": "Rapidata"
+  },
+  "postUrl": "https://x.com/RapidataAI/status/2128559635304939738",
+  "createdAt": "2026-12-03T18:38:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128559635304939738/video.mp4",
+  "promptShared": true,
+  "promptText": "Introducing craftBench: 2M human judgments for 30 models on 100 building prompts, for Minecraft. The model writes code that places the blocks. We film every build from outside and inside, and people vote blind.\n\n#1: Gemini 4 Neon, just ahead of Gemini 4 Carbon & Argon. Congrats :) 🔥\n\nAll evaluated dimensions, judgements, prompts and outputs on http://benchmark.ai/llm-to-minecraft",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128559635304939738/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128559635304939738"
+ },
+ {
+  "id": "2128562261895569777",
+  "title": "Autonomous second brain workflow in Obsidian",
+  "title_zh": "Obsidian 中的多智能体第二大脑工作流",
+  "category": "explainer",
+  "author": {
+   "handle": "Mr_Buzzoni",
+   "name": "Mr. Buzzoni"
+  },
+  "postUrl": "https://x.com/Mr_Buzzoni/status/2128562261895569777",
+  "createdAt": "2026-12-03T18:49:24.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128562261895569777/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2128562261895569777/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128562261895569777"
+ },
+ {
+  "id": "2128564929917600221",
+  "title": "Browser game Chime cart running in Three.js",
+  "title_zh": "基于Three.js在浏览器运行的游戏Chime cart",
+  "category": "game",
+  "author": {
+   "handle": "chirovisuals",
+   "name": "Chiro Visuals"
+  },
+  "postUrl": "https://x.com/chirovisuals/status/2128564929917600221",
+  "createdAt": "2026-12-03T19:00:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128564929917600221/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128564929917600221/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128564929917600221"
+ },
+ {
+  "id": "2128582770255429801",
+  "title": "A robotic human heart built in Three.js",
+  "title_zh": "Three.js 构建的机械人类心脏",
+  "category": "comparison",
+  "author": {
+   "handle": "aimorebou",
+   "name": "Aimore"
+  },
+  "postUrl": "https://x.com/aimorebou/status/2128582770255429801",
+  "createdAt": "2026-12-03T20:10:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128582770255429801/video.mp4",
+  "promptShared": true,
+  "promptText": "3 AI models. One prompt: build a robotic human heart in Three.js\n\nClaude Fable 5.2 — mechanical precision\nClaude Opus 5.5 — glowing arteries and translucent \nmaterials\n\nGemini 4 Neon — internal circuitry\n\nWatch what Gemini does halfway through\n\nWhich one wins?",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128582770255429801/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128582770255429801"
+ },
+ {
+  "id": "2128592603335798876",
+  "title": "Whale breaching scene comparison across four models",
+  "title_zh": "四款模型生成鲸鱼破水场景对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Bhavani_00007",
+   "name": "Bhavy☄️"
+  },
+  "postUrl": "https://x.com/Bhavani_00007/status/2128592603335798876",
+  "createdAt": "2026-12-03T20:49:58.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128592603335798876/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128592603335798876/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128592603335798876"
  }
 ]

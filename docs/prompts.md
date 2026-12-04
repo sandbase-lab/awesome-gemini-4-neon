@@ -2,7 +2,7 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-58 Gemini 4 Neon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Neon on SandBase Lab. New to prompting Gemini 4 Neon? Start with the [prompt guide](prompt-guide.md).
+62 Gemini 4 Neon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Neon on SandBase Lab. New to prompting Gemini 4 Neon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
@@ -12,7 +12,7 @@ Each entry quotes the creator's post as published on X, where the prompt is shar
 - [Product UI](#ui-demo) (7)
 - [Explainers](#explainer) (4)
 - [Launch films](#launch-film) (4)
-- [Tests & comparisons](#comparison) (23)
+- [Tests & comparisons](#comparison) (27)
 
 <a id="3d-scene"></a>
 
@@ -1184,4 +1184,69 @@ Opus kept the black sequined jacket, the fedora with the white band, the curls, 
 Neon turned it into a guy in a white jacket with rosy cheeks and a flat hat.
 
 Full workflow, prompt and Blender setup in the article below
+```
+
+### Sacred tree 3D scenes across four AI models
+
+[@0xLupenn](https://x.com/0xLupenn/status/2128279176188772795) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128279176188772795/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128279176188772795?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+Pixar spends $175 million on a single movie and renders each frame for 24 hours. I gave four AI models the same prompt and all four built a full 3D scene from scratch
+
+Fable 5.2 vs Opus 5.5 vs Gemini 4 Neon vs Sonnet 5.5. One prompt - "Sacred Tree." Fable built a glowing structure of rings and spirals above water, Opus made a Japanese sakura in the rain with every drop reflecting, Gemini created a crystal tree with floating stone spheres, and Sonnet grew a living tree with golden roots in fog
+
+Water moves, leaves fall, light shifts in real time. Each model chose its own palette, its own physics, its own atmosphere - and none repeated the other. Everything runs in the browser with zero lines of code
+
+Watch this video. An animation studio of 200 people versus four prompts - and the prompts are already winning
+```
+
+### Comparison of Christmas snow globes built in HTML
+
+[@hypeorhelp](https://x.com/hypeorhelp/status/2128528967665688620) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128528967665688620/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128528967665688620?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+I gave Gemini and Claude the same prompt: build a Christmas snow globe in one HTML file. First answer, no edits.
+Both passed all 5 checks. They still look nothing alike.
+
+Gemini 4 Neon (moderate thinking): 3 houses, 6 pine trees, a snowman, a street lamp. 1,500 big flakes, and a shake whips them into a swirl.
+
+Claude Opus 5.5 (medium effort): 2 houses, 3 trees with stars on top, a snowman, a street lamp. 2,400 flakes, but they're small. On a phone you'll barely see them. A third of the snow starts already lying on the ground.
+
+Both globes wobble when you shake them, and both work with the mouse and the space bar.
+
+The checks: it runs, the village is inside the glass, the snow is visible and falls slowly, the shake works, the snow settles again.
+
+On video Gemini wins, simply because you can see the snow. Claude did it in 655 lines of code, Gemini needed 993.
+
+Which one would you put on your desktop for December?
+```
+
+### Minecraft building benchmark comparison across thirty models
+
+[@RapidataAI](https://x.com/RapidataAI/status/2128559635304939738) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2128559635304939738/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128559635304939738?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+Introducing craftBench: 2M human judgments for 30 models on 100 building prompts, for Minecraft. The model writes code that places the blocks. We film every build from outside and inside, and people vote blind.
+
+#1: Gemini 4 Neon, just ahead of Gemini 4 Carbon & Argon. Congrats :) 🔥
+
+All evaluated dimensions, judgements, prompts and outputs on http://benchmark.ai/llm-to-minecraft
+```
+
+### A robotic human heart built in Three.js
+
+[@aimorebou](https://x.com/aimorebou/status/2128582770255429801) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128582770255429801/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128582770255429801?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+3 AI models. One prompt: build a robotic human heart in Three.js
+
+Claude Fable 5.2 — mechanical precision
+Claude Opus 5.5 — glowing arteries and translucent 
+materials
+
+Gemini 4 Neon — internal circuitry
+
+Watch what Gemini does halfway through
+
+Which one wins?
 ```
