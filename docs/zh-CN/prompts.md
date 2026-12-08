@@ -2,12 +2,12 @@
 
 [English](../prompts.md) · 简体中文 · [← 返回合集](../../README.zh-CN.md)
 
-共 62 条 Gemini 4 Neon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Gemini 4 Neon 一键 **复刻**。第一次写 Gemini 4 Neon 提示词？先看 [提示词写法](prompt-guide.md)。
+共 64 条 Gemini 4 Neon 视频，作者公开了提示词。打开即可查看提示词、观看视频，并在 SandBase Lab 上用 Gemini 4 Neon 一键 **复刻**。第一次写 Gemini 4 Neon 提示词？先看 [提示词写法](prompt-guide.md)。
 
 每条都按 X 上发布的原文引用作者帖子。有的作者描述的是任务而不是完整提示词，有的把全文放在回复里，请打开 X 原帖查看讨论串。帖子原文保留作者语言。
 
-- [3D 场景](#3d-scene) (9)
-- [动效](#motion-graphics) (7)
+- [3D 场景](#3d-scene) (10)
+- [动效](#motion-graphics) (8)
 - [游戏](#game) (4)
 - [产品界面](#ui-demo) (7)
 - [讲解](#explainer) (4)
@@ -235,6 +235,42 @@ The full 3-world connected 4K film + Act III (The Sunken Sanctum) drops tomorrow
 Copy-paste Prompt for the exact Blender 5.3 night/wet-reflection lighting rules is in the comment below ↓
 ```
 
+### 浏览器中交互式3D V6发动机剖面展示
+
+[@merccante](https://x.com/merccante/status/2130368791938838997) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130368791938838997/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130368791938838997?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+holy f*ck... this skill turns Gemini 4 Neon into a 3D ENGINEER
+
+one line → a full 3D engine you can spin and look inside, right in your browser
+
+99% of people will keep reading walls of text from their AI. please don't be one of them
+
+no Blender. no 3D skills. 0$. the difference is INSANE
+
+just send this post to your Antigravity and enjoy. here's full guide:
+
+first understand how it works:
+
+• you type: /visualize explain how a V6 engine works
+• it decides itself: machines → 3D cutaway, algorithms → 2D interactive page
+• you get ONE offline HTML file: steps, callouts, live readouts, Tune sliders, What-If mode
+
+step 1 → install (Node 24+ and Chrome):
+git clone https://github.com/Aaryan1524/Visualize.git ~/.gemini/config/skills/visualize
+cd ~/.gemini/config/skills/visualize && npm install
+
+step 2 → type /visualize + ANYTHING: jet engine, rocket, GPU rack, your own algorithm
+
+step 3 → open "Now You Try": the page gives you a task and checks your answer live
+
+already built with it: Raptor engine, turbofan, ASML EUV machine, Mechazilla catch
+
+works in Codex & Claude Code too.
+
+I'm praying you don't lose it. try it TONIGHT
+```
+
 <a id="motion-graphics"></a>
 
 ## 动效
@@ -345,6 +381,16 @@ A 15-second stop-motion-style 2D layered paper-cut and photorealistic live-actio
 00:09-00:15: As the girl holds up the curled cobalt-blue paper ocean canopy (matching image 2), the bare dark walnut wooden desk underneath is revealed with two shiny real silver paperclips and the bright tangerine-orange layered paper-cut goldfish flopping energetically on the wood! The girl gasps softly with wide amazed eyes. The orange paper goldfish flops and hops playfully out from under the paper edge onto the open wooden desk; the girl lets the blue paper sheet settle curled behind her and darts eagerly out off the torn paper onto the real wooden table chasing after the fish.
 
 Audio: Light whimsical European chamber music (playful pizzicato strings and soft piano), crisp blue pencil scratching, satisfying thick paper peeling and crinkling foley, tiny rapid paper footsteps, soft papery flopping sounds, and a tiny cute wordless gasp. Keep lighting, character silhouette, flat paper texture, and object count completely consistent.
+```
+
+### 纯代码生成的黑客帝国像素动画场景
+
+[@majidmanzarpour](https://x.com/majidmanzarpour/status/2129300901936746853) · [观看](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129300901936746853/video.mp4) · [在 SandBase Lab 复刻](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129300901936746853?lang=zh-CN&utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+Gemini 4 Neon xhigh, animated pixel art scene from the Matrix, pure code
+
+prompt shared below to animate any concept 👇
 ```
 
 <a id="game"></a>

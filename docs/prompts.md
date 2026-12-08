@@ -2,12 +2,12 @@
 
 English · [简体中文](zh-CN/prompts.md) · [← Back to the collection](../README.md)
 
-62 Gemini 4 Neon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Neon on SandBase Lab. New to prompting Gemini 4 Neon? Start with the [prompt guide](prompt-guide.md).
+64 Gemini 4 Neon videos whose creators shared the prompt. Open one to read the prompt, watch the video and **Recreate** it with Gemini 4 Neon on SandBase Lab. New to prompting Gemini 4 Neon? Start with the [prompt guide](prompt-guide.md).
 
 Each entry quotes the creator's post as published on X, where the prompt is shared. Some creators describe the task rather than pasting the whole prompt, and some put the full text in a reply: open the post on X to read the thread. Posts keep the creator's language.
 
-- [3D scenes](#3d-scene) (9)
-- [Motion graphics](#motion-graphics) (7)
+- [3D scenes](#3d-scene) (10)
+- [Motion graphics](#motion-graphics) (8)
 - [Games](#game) (4)
 - [Product UI](#ui-demo) (7)
 - [Explainers](#explainer) (4)
@@ -235,6 +235,42 @@ The full 3-world connected 4K film + Act III (The Sunken Sanctum) drops tomorrow
 Copy-paste Prompt for the exact Blender 5.3 night/wet-reflection lighting rules is in the comment below ↓
 ```
 
+### Interactive 3D V6 engine cutaway in browser
+
+[@merccante](https://x.com/merccante/status/2130368791938838997) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130368791938838997/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130368791938838997?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+holy f*ck... this skill turns Gemini 4 Neon into a 3D ENGINEER
+
+one line → a full 3D engine you can spin and look inside, right in your browser
+
+99% of people will keep reading walls of text from their AI. please don't be one of them
+
+no Blender. no 3D skills. 0$. the difference is INSANE
+
+just send this post to your Antigravity and enjoy. here's full guide:
+
+first understand how it works:
+
+• you type: /visualize explain how a V6 engine works
+• it decides itself: machines → 3D cutaway, algorithms → 2D interactive page
+• you get ONE offline HTML file: steps, callouts, live readouts, Tune sliders, What-If mode
+
+step 1 → install (Node 24+ and Chrome):
+git clone https://github.com/Aaryan1524/Visualize.git ~/.gemini/config/skills/visualize
+cd ~/.gemini/config/skills/visualize && npm install
+
+step 2 → type /visualize + ANYTHING: jet engine, rocket, GPU rack, your own algorithm
+
+step 3 → open "Now You Try": the page gives you a task and checks your answer live
+
+already built with it: Raptor engine, turbofan, ASML EUV machine, Mechazilla catch
+
+works in Codex & Claude Code too.
+
+I'm praying you don't lose it. try it TONIGHT
+```
+
 <a id="motion-graphics"></a>
 
 ## Motion graphics
@@ -345,6 +381,16 @@ A 15-second stop-motion-style 2D layered paper-cut and photorealistic live-actio
 00:09-00:15: As the girl holds up the curled cobalt-blue paper ocean canopy (matching image 2), the bare dark walnut wooden desk underneath is revealed with two shiny real silver paperclips and the bright tangerine-orange layered paper-cut goldfish flopping energetically on the wood! The girl gasps softly with wide amazed eyes. The orange paper goldfish flops and hops playfully out from under the paper edge onto the open wooden desk; the girl lets the blue paper sheet settle curled behind her and darts eagerly out off the torn paper onto the real wooden table chasing after the fish.
 
 Audio: Light whimsical European chamber music (playful pizzicato strings and soft piano), crisp blue pencil scratching, satisfying thick paper peeling and crinkling foley, tiny rapid paper footsteps, soft papery flopping sounds, and a tiny cute wordless gasp. Keep lighting, character silhouette, flat paper texture, and object count completely consistent.
+```
+
+### Animated Matrix pixel art scene generated from code
+
+[@majidmanzarpour](https://x.com/majidmanzarpour/status/2129300901936746853) · [Watch](https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129300901936746853/video.mp4) · [Recreate on SandBase Lab](https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129300901936746853?utm_source=github&utm_medium=docs&utm_campaign=awesome-gemini-4-neon&utm_content=prompt-index)
+
+```text
+Gemini 4 Neon xhigh, animated pixel art scene from the Matrix, pure code
+
+prompt shared below to animate any concept 👇
 ```
 
 <a id="game"></a>

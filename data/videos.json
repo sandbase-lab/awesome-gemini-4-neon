@@ -382,24 +382,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2123183419442205140"
  },
  {
-  "id": "2123184113561817370",
-  "title": "Motion design for a pelican product",
-  "title_zh": "鹈鹕产品动态设计展示",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "chetaslua",
-   "name": "Chetaslua"
-  },
-  "postUrl": "https://x.com/chetaslua/status/2123184113561817370",
-  "createdAt": "2026-11-18T22:38:34.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123184113561817370/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123184113561817370/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2123184113561817370"
- },
- {
   "id": "2123185466417746256",
   "title": "A sleepy hedgehog animation",
   "title_zh": "一只瞌睡刺猬的动画演示",
@@ -416,6 +398,24 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123185466417746256/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2123185466417746256"
+ },
+ {
+  "id": "2123185596785144223",
+  "title": "A motion design demonstration",
+  "title_zh": "一段动态设计效果演示",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "0x0SojalSec",
+   "name": "Md Ismail Šojal 🕷️"
+  },
+  "postUrl": "https://x.com/0x0SojalSec/status/2123185596785144223",
+  "createdAt": "2026-11-18T22:44:27.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2123184113561817370/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123184113561817370/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2123185596785144223"
  },
  {
   "id": "2123187613230370937",
@@ -576,7 +576,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123222816325869685/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 1,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2123222816325869685/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2123219124260315301"
  },
@@ -1165,24 +1165,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2124048415718007093"
  },
  {
-  "id": "2124131378770182389",
-  "title": "Code-generated singing and visuals without external assets",
-  "title_zh": "纯代码生成的歌唱音频与视觉效果",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "chetaslua",
-   "name": "Chetaslua"
-  },
-  "postUrl": "https://x.com/chetaslua/status/2124131378770182389",
-  "createdAt": "2026-11-21T13:22:39.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2124131378770182389/video.mp4",
-  "promptShared": false,
-  "featured": 2,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2124131378770182389/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2124131378770182389"
- },
- {
   "id": "2124143337623932934",
   "title": "Fluid motion design animation and visual storytelling",
   "title_zh": "流畅转场动态设计与视觉叙事动画",
@@ -1286,7 +1268,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2124508873897726028/video.mp4",
   "promptShared": false,
-  "featured": 3,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2124508873897726028/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2124508873897726028"
  },
@@ -2667,7 +2649,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2125706215699460335/video.mp4",
   "promptShared": false,
-  "featured": 5,
+  "featured": 7,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2125706215699460335/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125706215699460335"
  },
@@ -2999,24 +2981,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125985880217395548"
  },
  {
-  "id": "2125992203634028965",
-  "title": "Motion Graphics Breakdown of a 3D Short Film",
-  "title_zh": "3D短片动态图形拆解展示",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "HarshithLucky3",
-   "name": "Harshith"
-  },
-  "postUrl": "https://x.com/HarshithLucky3/status/2125992203634028965",
-  "createdAt": "2026-11-26T16:36:55.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125992203634028965/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2125992203634028965/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2125992203634028965"
- },
- {
   "id": "2126005657140641960",
   "title": "Interactive 3D architectural scene in browser",
   "title_zh": "浏览器内运行的交互式3D建筑场景",
@@ -3232,7 +3196,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126145225965863286/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 3,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2126145225965863286/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126145225965863286"
  },
@@ -3268,7 +3232,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126184852148138338/video.mp4",
   "promptShared": false,
-  "featured": 1,
+  "featured": 2,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126184852148138338/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126184852148138338"
  },
@@ -3563,24 +3527,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126365578214420723/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126365578214420723"
- },
- {
-  "id": "2126367827045269882",
-  "title": "A vision of the year 2040 in HTML",
-  "title_zh": "单HTML文件呈现2040年未来图景",
-  "category": "motion-graphics",
-  "author": {
-   "handle": "SahilPanhotra",
-   "name": "Sahil Panhotra | Indie Builder"
-  },
-  "postUrl": "https://x.com/SahilPanhotra/status/2126367827045269882",
-  "createdAt": "2026-11-27T17:29:30.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126367827045269882/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126367827045269882/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126367827045269882"
  },
  {
   "id": "2126369371538735498",
@@ -3960,7 +3906,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126648060679782793/video.mp4",
   "promptShared": false,
-  "featured": 7,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2126648060679782793/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2126648060679782793"
  },
@@ -5178,7 +5124,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127595681909186616/video.mp4",
   "promptShared": false,
-  "featured": 6,
+  "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2127595681909186616/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127595681909186616"
  },
@@ -5401,24 +5347,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127803222546919736"
  },
  {
-  "id": "2127809818425704522",
-  "title": "3D Interactive Car Scene with Transitions",
-  "title_zh": "带转场效果的3D可交互汽车场景",
-  "category": "3d-scene",
-  "author": {
-   "handle": "thtbee_",
-   "name": "Bee"
-  },
-  "postUrl": "https://x.com/thtbee_/status/2127809818425704522",
-  "createdAt": "2026-12-01T16:59:28.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127809818425704522/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127809818425704522/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127809818425704522"
- },
- {
   "id": "2127815726253928709",
   "title": "3D historical map render of Concord",
   "title_zh": "康科德历史3D地图渲染测试",
@@ -5617,24 +5545,6 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2127860379288006787/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127860379288006787"
- },
- {
-  "id": "2127883970453049416",
-  "title": "Side by side model comparison on same prompt",
-  "title_zh": "同一提示词下两种模型的对比",
-  "category": "comparison",
-  "author": {
-   "handle": "VeniceAI",
-   "name": "Venice"
-  },
-  "postUrl": "https://x.com/VeniceAI/status/2127883970453049416",
-  "createdAt": "2026-12-01T21:54:07.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127883970453049416/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2127883970453049416/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2127883970453049416"
  },
  {
   "id": "2127968998746644577",
@@ -6107,24 +6017,6 @@
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128341357534351816"
  },
  {
-  "id": "2128373303782060185",
-  "title": "Motion graphics breakdown of invariant subspace problem",
-  "title_zh": "不变子空间数学难题证明的动效解析",
-  "category": "explainer",
-  "author": {
-   "handle": "HarshithLucky3",
-   "name": "Harshith"
-  },
-  "postUrl": "https://x.com/HarshithLucky3/status/2128373303782060185",
-  "createdAt": "2026-12-03T06:18:33.000Z",
-  "durationMs": null,
-  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128373303782060185/video.mp4",
-  "promptShared": false,
-  "featured": null,
-  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128373303782060185/poster.jpg",
-  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128373303782060185"
- },
- {
   "id": "2128429149349921117",
   "title": "Motion graphics for two fictional brands",
   "title_zh": "为两个虚构品牌设计的动态图形视频",
@@ -6373,7 +6265,7 @@
   "durationMs": null,
   "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128529556478771672/video.mp4",
   "promptShared": false,
-  "featured": null,
+  "featured": 5,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128529556478771672/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128529556478771672"
  },
@@ -6522,5 +6414,691 @@
   "featured": null,
   "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128592603335798876/poster.jpg",
   "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128592603335798876"
+ },
+ {
+  "id": "2128622920675008560",
+  "title": "Code generated 3D animation",
+  "title_zh": "纯代码生成的3D动画",
+  "category": "3d-scene",
+  "author": {
+   "handle": "ExactlyJosh",
+   "name": "Joshua Gabriel"
+  },
+  "postUrl": "https://x.com/ExactlyJosh/status/2128622920675008560",
+  "createdAt": "2026-12-03T22:50:26.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128622920675008560/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128622920675008560/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128622920675008560"
+ },
+ {
+  "id": "2128667055553499513",
+  "title": "F1 car in the rain generation comparison",
+  "title_zh": "雨天F1赛车生成效果横向对比",
+  "category": "comparison",
+  "author": {
+   "handle": "0xmurasame",
+   "name": "Murasame"
+  },
+  "postUrl": "https://x.com/0xmurasame/status/2128667055553499513",
+  "createdAt": "2026-12-04T01:45:49.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128667055553499513/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128667055553499513/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128667055553499513"
+ },
+ {
+  "id": "2128800489404051899",
+  "title": "Pelican riding bicycle made of prompt text",
+  "title_zh": "用提示词文本编写的骑单车鹈鹕",
+  "category": "kinetic-type",
+  "author": {
+   "handle": "chetaslua",
+   "name": "Chetaslua"
+  },
+  "postUrl": "https://x.com/chetaslua/status/2128800489404051899",
+  "createdAt": "2026-12-04T10:36:02.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128800489404051899/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128800489404051899/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128800489404051899"
+ },
+ {
+  "id": "2128874161414226239",
+  "title": "Blender rendering comparison between MiniMax M4 and Gemini 4 Neon",
+  "title_zh": "MiniMax M4与Gemini 4 Neon的Blender效果对比",
+  "category": "comparison",
+  "author": {
+   "handle": "SaniAiTech",
+   "name": "Sani Ai Tech"
+  },
+  "postUrl": "https://x.com/SaniAiTech/status/2128874161414226239",
+  "createdAt": "2026-12-04T15:28:47.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128874161414226239/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128874161414226239/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128874161414226239"
+ },
+ {
+  "id": "2128891391119855699",
+  "title": "Semiconductor cleanroom Blender render using Python pipeline",
+  "title_zh": "基于Python管线的半导体无尘室Blender渲染",
+  "category": "3d-scene",
+  "author": {
+   "handle": "OLeisgen",
+   "name": "Oliver Leisgen"
+  },
+  "postUrl": "https://x.com/OLeisgen/status/2128891391119855699",
+  "createdAt": "2026-12-04T16:37:15.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128891391119855699/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2128891391119855699/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2128891391119855699"
+ },
+ {
+  "id": "2129085785773338991",
+  "title": "Virtualized geometry engine in WebGPU",
+  "title_zh": "WebGPU虚拟化几何引擎演示",
+  "category": "3d-scene",
+  "author": {
+   "handle": "ericflo",
+   "name": "Eric Florenzano"
+  },
+  "postUrl": "https://x.com/ericflo/status/2129085785773338991",
+  "createdAt": "2026-12-05T05:29:42.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129085785773338991/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129085785773338991/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129085785773338991"
+ },
+ {
+  "id": "2129195557256073463",
+  "title": "Brain MRI slice animation mapping an artery loop",
+  "title_zh": "标记动脉环的脑部MRI切片动画",
+  "category": "data-viz",
+  "author": {
+   "handle": "Legendaryy",
+   "name": "Legendary"
+  },
+  "postUrl": "https://x.com/Legendaryy/status/2129195557256073463",
+  "createdAt": "2026-12-05T12:45:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129195557256073463/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129195557256073463/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129195557256073463"
+ },
+ {
+  "id": "2129254909304504651",
+  "title": "3D scene generated in Three.js with Gemini 4 Neon",
+  "title_zh": "Gemini 4 Neon生成的Three.js三维场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "thtbee_",
+   "name": "Bee"
+  },
+  "postUrl": "https://x.com/thtbee_/status/2129254909304504651",
+  "createdAt": "2026-12-05T16:41:44.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129254909304504651/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129254909304504651/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129254909304504651"
+ },
+ {
+  "id": "2129286713595850935",
+  "title": "Smooth UI components generated with Gemini 4 Neon",
+  "title_zh": "Gemini 4 Neon 生成的流畅界面组件",
+  "category": "ui-demo",
+  "author": {
+   "handle": "zodchiii",
+   "name": "darkzodchi"
+  },
+  "postUrl": "https://x.com/zodchiii/status/2129286713595850935",
+  "createdAt": "2026-12-05T18:48:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129286713595850935/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129286713595850935/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129286713595850935"
+ },
+ {
+  "id": "2129300901936746853",
+  "title": "Animated Matrix pixel art scene generated from code",
+  "title_zh": "纯代码生成的黑客帝国像素动画场景",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "majidmanzarpour",
+   "name": "Majid Manzarpour"
+  },
+  "postUrl": "https://x.com/majidmanzarpour/status/2129300901936746853",
+  "createdAt": "2026-12-05T19:44:30.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129300901936746853/video.mp4",
+  "promptShared": true,
+  "promptText": "Gemini 4 Neon xhigh, animated pixel art scene from the Matrix, pure code\n\nprompt shared below to animate any concept 👇",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129300901936746853/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129300901936746853"
+ },
+ {
+  "id": "2129581565843824872",
+  "title": "Post-apocalyptic 3D scene comparison in Blender CLI",
+  "title_zh": "Blender CLI后启示录3D场景生成对比",
+  "category": "comparison",
+  "author": {
+   "handle": "maxt3chno",
+   "name": "Max"
+  },
+  "postUrl": "https://x.com/maxt3chno/status/2129581565843824872",
+  "createdAt": "2026-12-06T14:19:45.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129581565843824872/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129581565843824872/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129581565843824872"
+ },
+ {
+  "id": "2129596107525419058",
+  "title": "Three-dimensional neon wireframe jazz band animation",
+  "title_zh": "3D霓虹线框爵士乐队动画",
+  "category": "3d-scene",
+  "author": {
+   "handle": "HarshithLucky3",
+   "name": "Harshith"
+  },
+  "postUrl": "https://x.com/HarshithLucky3/status/2129596107525419058",
+  "createdAt": "2026-12-06T15:17:32.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129596107525419058/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129596107525419058/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129596107525419058"
+ },
+ {
+  "id": "2129611987097415938",
+  "title": "Animation generated by a Python script",
+  "title_zh": "由Python脚本生成的动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "SahilPanhotra",
+   "name": "Sahil Panhotra | Indie Builder"
+  },
+  "postUrl": "https://x.com/SahilPanhotra/status/2129611987097415938",
+  "createdAt": "2026-12-06T16:20:38.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129611987097415938/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129611987097415938/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129611987097415938"
+ },
+ {
+  "id": "2129662227028525319",
+  "title": "Interactive 3D robotics engineering simulation game",
+  "title_zh": "交互式 3D 机器人工程仿真游戏",
+  "category": "game",
+  "author": {
+   "handle": "0xCarnagee",
+   "name": "Carnage"
+  },
+  "postUrl": "https://x.com/0xCarnagee/status/2129662227028525319",
+  "createdAt": "2026-12-06T19:40:16.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129662227028525319/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129662227028525319/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129662227028525319"
+ },
+ {
+  "id": "2129682192188182565",
+  "title": "Gemini reaction video",
+  "title_zh": "Gemini反应视频",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "HarshithLucky3",
+   "name": "Harshith"
+  },
+  "postUrl": "https://x.com/HarshithLucky3/status/2129682192188182565",
+  "createdAt": "2026-12-06T20:59:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2129682192188182565/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2129682192188182565/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129682192188182565"
+ },
+ {
+  "id": "2129810052353823104",
+  "title": "Model inference performance optimization on M2 Ultra Mac",
+  "title_zh": "M2 Ultra Mac上的模型推理性能优化",
+  "category": "data-viz",
+  "author": {
+   "handle": "mycharmspace",
+   "name": "Tianyi Zhang"
+  },
+  "postUrl": "https://x.com/mycharmspace/status/2129810052353823104",
+  "createdAt": "2026-12-07T05:27:41.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129810052353823104/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129810052353823104/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129810052353823104"
+ },
+ {
+  "id": "2129887119552463131",
+  "title": "Terminal animation of a lollercopter",
+  "title_zh": "终端中的字符直升机动画",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "wolframs91",
+   "name": "wolfram"
+  },
+  "postUrl": "https://x.com/wolframs91/status/2129887119552463131",
+  "createdAt": "2026-12-07T10:33:55.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129887119552463131/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129887119552463131/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129887119552463131"
+ },
+ {
+  "id": "2129901556812435675",
+  "title": "Matrix code animation made with words",
+  "title_zh": "纯文本代码构成的黑客帝国动画",
+  "category": "kinetic-type",
+  "author": {
+   "handle": "chetaslua",
+   "name": "Chetaslua"
+  },
+  "postUrl": "https://x.com/chetaslua/status/2129901556812435675",
+  "createdAt": "2026-12-07T11:31:17.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129901556812435675/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129901556812435675/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129901556812435675"
+ },
+ {
+  "id": "2129923738271715383",
+  "title": "Code-rendered animated music video",
+  "title_zh": "纯代码渲染制作的动画音乐MV",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "momotomo1",
+   "name": "不可避です"
+  },
+  "postUrl": "https://x.com/momotomo1/status/2129923738271715383",
+  "createdAt": "2026-12-07T12:59:25.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129923738271715383/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129923738271715383/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129923738271715383"
+ },
+ {
+  "id": "2129938139993264186",
+  "title": "Reaction video to a lengthy reply",
+  "title_zh": "面对长篇回复的反应视频",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "HarshithLucky3",
+   "name": "Harshith"
+  },
+  "postUrl": "https://x.com/HarshithLucky3/status/2129938139993264186",
+  "createdAt": "2026-12-07T13:56:39.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2129938139993264186/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2129938139993264186/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129938139993264186"
+ },
+ {
+  "id": "2129979501178126580",
+  "title": "Anime swordswoman modeling comparison Opus 5.5 versus Gemini Neon",
+  "title_zh": "动漫女剑士建模对比：Opus 5.5对决Gemini Neon",
+  "category": "comparison",
+  "author": {
+   "handle": "Lumitri_x",
+   "name": "Lumitrix"
+  },
+  "postUrl": "https://x.com/Lumitri_x/status/2129979501178126580",
+  "createdAt": "2026-12-07T16:41:00.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129979501178126580/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2129979501178126580/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129979501178126580"
+ },
+ {
+  "id": "2129988646073692343",
+  "title": "Pixel agents dashboard built with Gemini 4 Neon",
+  "title_zh": "Gemini 4 Neon构建的像素智能体仪表盘",
+  "category": "ui-demo",
+  "author": {
+   "handle": "de1lymoon",
+   "name": "Alex"
+  },
+  "postUrl": "https://x.com/de1lymoon/status/2129988646073692343",
+  "createdAt": "2026-12-07T17:17:21.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2129988646073692343/video.mp4",
+  "promptShared": false,
+  "featured": 6,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2129988646073692343/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2129988646073692343"
+ },
+ {
+  "id": "2130000845865697423",
+  "title": "Technical breakdown of an anime shooter game",
+  "title_zh": "动漫射击游戏开发技术解析",
+  "category": "explainer",
+  "author": {
+   "handle": "kevin_t_ngo",
+   "name": "Kevin Ngo"
+  },
+  "postUrl": "https://x.com/kevin_t_ngo/status/2130000845865697423",
+  "createdAt": "2026-12-07T18:05:49.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2130000845865697423/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-argon/2130000845865697423/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130000845865697423"
+ },
+ {
+  "id": "2130060247033401853",
+  "title": "A realistic 3D animated dog model",
+  "title_zh": "逼真的 3D 动画狗模型演示",
+  "category": "3d-scene",
+  "author": {
+   "handle": "ziwenxu_",
+   "name": "Ziwen"
+  },
+  "postUrl": "https://x.com/ziwenxu_/status/2130060247033401853",
+  "createdAt": "2026-12-07T22:01:52.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130060247033401853/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130060247033401853/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130060247033401853"
+ },
+ {
+  "id": "2130106239808077867",
+  "title": "Continuous one-take animation of app user interfaces",
+  "title_zh": "连续长镜头应用界面动画演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "paojiaofty",
+   "name": "Patrick Tian"
+  },
+  "postUrl": "https://x.com/paojiaofty/status/2130106239808077867",
+  "createdAt": "2026-12-08T01:04:37.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130106239808077867/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130106239808077867/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130106239808077867"
+ },
+ {
+  "id": "2130185383938003066",
+  "title": "A 3D digital paper visual story in Three.js",
+  "title_zh": "Three.js 构建的 3D 数字纸艺视觉故事",
+  "category": "3d-scene",
+  "author": {
+   "handle": "techartist_",
+   "name": "Techartist"
+  },
+  "postUrl": "https://x.com/techartist_/status/2130185383938003066",
+  "createdAt": "2026-12-08T06:19:07.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130185383938003066/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130185383938003066/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130185383938003066"
+ },
+ {
+  "id": "2130210827768672310",
+  "title": "Beat reactive music video generation workflow",
+  "title_zh": "基于节拍响应的音乐视频生成工作流",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "cryptowluha",
+   "name": "wluha"
+  },
+  "postUrl": "https://x.com/cryptowluha/status/2130210827768672310",
+  "createdAt": "2026-12-08T08:00:13.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130210827768672310/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130210827768672310/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130210827768672310"
+ },
+ {
+  "id": "2130221535545692356",
+  "title": "Three.js animation test Gemini 4 Neon versus Opus 5.5",
+  "title_zh": "Three.js动画测试：Gemini 4 Neon对比Opus 5.5",
+  "category": "comparison",
+  "author": {
+   "handle": "vorpal_onchain",
+   "name": "vorpal"
+  },
+  "postUrl": "https://x.com/vorpal_onchain/status/2130221535545692356",
+  "createdAt": "2026-12-08T08:42:46.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130221535545692356/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130221535545692356/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130221535545692356"
+ },
+ {
+  "id": "2130324868646531469",
+  "title": "Paper pop-up book story in Three.js",
+  "title_zh": "Three.js制作的立体纸雕童话场景",
+  "category": "3d-scene",
+  "author": {
+   "handle": "Phavorable",
+   "name": "Phavorable"
+  },
+  "postUrl": "https://x.com/Phavorable/status/2130324868646531469",
+  "createdAt": "2026-12-08T15:33:22.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130324868646531469/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130324868646531469/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130324868646531469"
+ },
+ {
+  "id": "2130330607112867952",
+  "title": "Background scene comparison between Gemini Neon checkpoints",
+  "title_zh": "Gemini Neon不同检查点背景场景对比",
+  "category": "comparison",
+  "author": {
+   "handle": "Bhavani_00007",
+   "name": "Bhavy☄️"
+  },
+  "postUrl": "https://x.com/Bhavani_00007/status/2130330607112867952",
+  "createdAt": "2026-12-08T15:56:11.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130330607112867952/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130330607112867952/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130330607112867952"
+ },
+ {
+  "id": "2130332049282326770",
+  "title": "A tribute video in memory of Jun Maeda",
+  "title_zh": "纪念麻枝准先生的AI生成视频",
+  "category": "motion-graphics",
+  "author": {
+   "handle": "SherlockYzz",
+   "name": "折木柯南"
+  },
+  "postUrl": "https://x.com/SherlockYzz/status/2130332049282326770",
+  "createdAt": "2026-12-08T16:01:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130332049282326770/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130332049282326770/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130332049282326770"
+ },
+ {
+  "id": "2130345472166416824",
+  "title": "Visualizing Google repositories in a 3D node terminal",
+  "title_zh": "3D节点终端可视化展示Google代码仓库",
+  "category": "data-viz",
+  "author": {
+   "handle": "0xWifter",
+   "name": "Wifter"
+  },
+  "postUrl": "https://x.com/0xWifter/status/2130345472166416824",
+  "createdAt": "2026-12-08T16:55:15.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130345472166416824/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130345472166416824/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130345472166416824"
+ },
+ {
+  "id": "2130348501728895363",
+  "title": "Robotics engineering marketing system demo",
+  "title_zh": "机器人工程营销系统演示",
+  "category": "ui-demo",
+  "author": {
+   "handle": "noisyb0y1",
+   "name": "Noisy"
+  },
+  "postUrl": "https://x.com/noisyb0y1/status/2130348501728895363",
+  "createdAt": "2026-12-08T17:07:17.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2130348501728895363/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-carbon/2130348501728895363/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130348501728895363"
+ },
+ {
+  "id": "2130368791938838997",
+  "title": "Interactive 3D V6 engine cutaway in browser",
+  "title_zh": "浏览器中交互式3D V6发动机剖面展示",
+  "category": "3d-scene",
+  "author": {
+   "handle": "merccante",
+   "name": "mercante"
+  },
+  "postUrl": "https://x.com/merccante/status/2130368791938838997",
+  "createdAt": "2026-12-08T18:27:54.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130368791938838997/video.mp4",
+  "promptShared": true,
+  "promptText": "holy f*ck... this skill turns Gemini 4 Neon into a 3D ENGINEER\n\none line → a full 3D engine you can spin and look inside, right in your browser\n\n99% of people will keep reading walls of text from their AI. please don't be one of them\n\nno Blender. no 3D skills. 0$. the difference is INSANE\n\njust send this post to your Antigravity and enjoy. here's full guide:\n\nfirst understand how it works:\n\n• you type: /visualize explain how a V6 engine works\n• it decides itself: machines → 3D cutaway, algorithms → 2D interactive page\n• you get ONE offline HTML file: steps, callouts, live readouts, Tune sliders, What-If mode\n\nstep 1 → install (Node 24+ and Chrome):\ngit clone https://github.com/Aaryan1524/Visualize.git ~/.gemini/config/skills/visualize\ncd ~/.gemini/config/skills/visualize && npm install\n\nstep 2 → type /visualize + ANYTHING: jet engine, rocket, GPU rack, your own algorithm\n\nstep 3 → open \"Now You Try\": the page gives you a task and checks your answer live\n\nalready built with it: Raptor engine, turbofan, ASML EUV machine, Mechazilla catch\n\nworks in Codex & Claude Code too.\n\nI'm praying you don't lose it. try it TONIGHT",
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130368791938838997/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130368791938838997"
+ },
+ {
+  "id": "2130377124158836781",
+  "title": "Animated video summarizing seven psychology laws",
+  "title_zh": "总结七大心理学法则的动画讲解视频",
+  "category": "explainer",
+  "author": {
+   "handle": "tirupathipodugu",
+   "name": "Tiru"
+  },
+  "postUrl": "https://x.com/tirupathipodugu/status/2130377124158836781",
+  "createdAt": "2026-12-08T19:01:01.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130377124158836781/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130377124158836781/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130377124158836781"
+ },
+ {
+  "id": "2130393549023674588",
+  "title": "Autonomous optimization loop testing iterative versions",
+  "title_zh": "自动化迭代与评估测试流程",
+  "category": "ui-demo",
+  "author": {
+   "handle": "sleepyjpeeg",
+   "name": "sleepy.jpeg"
+  },
+  "postUrl": "https://x.com/sleepyjpeeg/status/2130393549023674588",
+  "createdAt": "2026-12-08T20:06:17.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130393549023674588/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130393549023674588/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130393549023674588"
+ },
+ {
+  "id": "2130396200457187349",
+  "title": "3D scene test comparison across models",
+  "title_zh": "多模型3D场景测试对比",
+  "category": "comparison",
+  "author": {
+   "handle": "marcthecreatorr",
+   "name": "Marcel"
+  },
+  "postUrl": "https://x.com/marcthecreatorr/status/2130396200457187349",
+  "createdAt": "2026-12-08T20:16:49.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130396200457187349/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130396200457187349/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130396200457187349"
+ },
+ {
+  "id": "2130400674999312408",
+  "title": "AI trading desk with 3D profit and loss chart",
+  "title_zh": "包含3D盈亏图表的AI交易分析工作台",
+  "category": "data-viz",
+  "author": {
+   "handle": "ludoonchart",
+   "name": "ludoonchart"
+  },
+  "postUrl": "https://x.com/ludoonchart/status/2130400674999312408",
+  "createdAt": "2026-12-08T20:34:36.000Z",
+  "durationMs": null,
+  "mp4": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130400674999312408/video.mp4",
+  "promptShared": false,
+  "featured": null,
+  "poster": "https://www.sandbase.ai/lab/media/x/gemini-4-neon/2130400674999312408/poster.jpg",
+  "labUrl": "https://www.sandbase.ai/lab/ai-videos/gemini-4-neon/2130400674999312408"
  }
 ]
